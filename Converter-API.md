@@ -94,7 +94,7 @@ It contains a class called "Converter".
 <br>
 <h4><span class="glyphicon glyphicon-list"></span> Log</h4>
 <hr>
-<pre id="cv-log"></pre>';
+<pre id="cv-log"></pre>
   ```
   The template must contain the following elements:
   * `#cv-pg-bar`: The progress bar, its width will be changed to reflect the current progress.
