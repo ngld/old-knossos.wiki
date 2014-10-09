@@ -54,7 +54,7 @@ The official JS client can be found at http://s1.nebula.tproxy.de/static/convert
 It contains a class called "Converter".
 * new Converter(url, ticket)
   
-  The constructor takes a URL to the server (http://s1.nebula.tproxy.de/ws/converter in this case) as the first parameter and a ticket ID as its second parameter.
+  The constructor takes a URL to the server (ws://s1.nebula.tproxy.de/ws/converter in this case) as the first parameter and a ticket ID as its second parameter.
   
   The class has the following other methods:
 
