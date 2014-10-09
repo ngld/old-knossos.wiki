@@ -45,6 +45,8 @@ JSON response:
 | --------- | ---- |:----- |
 | json | string | The generated JSON data |
 | success | bool | Indicates whether the conversion was successful. |
+| finished | bool | True if the converter is done with this request. |
+| found | bool | False if the ticket ID wasn't found. |
 
 
 
