@@ -6,7 +6,7 @@
 * [mod.json schema][mod_schema]
 * The [online converter's API](Converter API)
 * The embedded browser's [JS API](JS API)
-* [fso:// Links](fso Links)
+* [fso:// Links](fso: Links)
 
 [schema]: https://github.com/ngld/knossos/tree/develop/converter/schema.txt
 [nb]: https://github.com/Hellzed/hlp-nebula
