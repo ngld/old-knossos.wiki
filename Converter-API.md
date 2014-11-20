@@ -53,7 +53,7 @@ JSON response:
 # The JS Client
 
 The official JS client can be found at http://s1.nebula.tproxy.de/static/converter.js .
-It contains a class called "Converter".
+It contains a class called "TaskWatcher".
 * new TaskWatcher(url, ticket, interactive)
   
   The constructor takes a URL to the server (ws://s1.nebula.tproxy.de in this case) as the first parameter, a ticket ID as its second parameter and a boolean indicating whether the user will interact (answer CAPTCHAS).
