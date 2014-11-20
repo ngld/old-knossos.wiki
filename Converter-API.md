@@ -54,9 +54,9 @@ JSON response:
 
 The official JS client can be found at http://s1.nebula.tproxy.de/static/converter.js .
 It contains a class called "Converter".
-* new Converter(url, ticket)
+* new TaskWatcher(url, ticket, interactive)
   
-  The constructor takes a URL to the server (ws://s1.nebula.tproxy.de/ws/converter in this case) as the first parameter and a ticket ID as its second parameter.
+  The constructor takes a URL to the server (ws://s1.nebula.tproxy.de in this case) as the first parameter, a ticket ID as its second parameter and a boolean indicating whether the user will interact (answer CAPTCHAS).
   
   The class has the following other methods:
 
@@ -75,10 +75,10 @@ It contains a class called "Converter".
 * emit(event, args)
   
   Allows the user to emit an event. **event** should be a string. **args** should be an array containing the parameters which will be passed to every event handler.
+  NOTE: This throws an exception if the connection is not interactive (see constructor).
 
-* connect(ticket)
+* connect()
   
-  The ticket parameter is optional and overrides the ticket ID given to the constructor.
   This method initiates the server connection and should be called after all event handlers have been set up.
 
 * bootstrap_ui(tpl)
