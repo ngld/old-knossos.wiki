@@ -54,7 +54,7 @@ Once you have everything setup, run `python waf configure` in the base directory
   # Install the python dependencies
   pip3 install six requests semantic_version raven
 
-  python3 configure.py
+  PATH="$PATH:/usr/local/opt/qt5/bin" python3 configure.py
   ninja run
   ```
 * You should now have a running instance of Knossos. To compile and run it again, you'll have to run `ninja run` again.
