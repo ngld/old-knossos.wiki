@@ -1,19 +1,4 @@
-# General instructions
-
 If you run into problems while following these directions, please [report it](https://github.com/ngld/knossos/issues/new).
-*Detailed instructions for [Linux](#linux), [Windows](#windows) and [macOS](#macos) are further down.*
-
-You need
-* Python (either > 2.7 or > 3.2)
-* libSDL2
-* OpenAL (either OpenAL Soft or Creative's OpenAL32.dll)
-* 7-Zip
-* Ninja
-
-And these Python modules: PyQt5, six, requests, semantic_version<br>
-If you install the raven module, Knossos will also be able to automatically report errors.
-
-Once you have everything setup, run `python waf configure` in the base directory. If it completes successfully, you can use `python waf run` to compile and run Knossos.
 
 # Linux
 
@@ -58,3 +43,19 @@ Once you have everything setup, run `python waf configure` in the base directory
   ninja run
   ```
 * You should now have a running instance of Knossos. To compile and run it again, you'll have to run `ninja run` again.
+
+# General instructions
+
+Use these if your OS is not listed.
+
+You need
+* Python (either > 2.7 or > 3.2)
+* libSDL2
+* OpenAL (either OpenAL Soft or Creative's OpenAL32.dll)
+* 7-Zip
+* Ninja
+
+And these Python modules: PyQt5, six, requests, semantic_version<br>
+If you install the raven module, Knossos will also be able to automatically report errors.
+
+Once you have everything setup, run `python configure.py` in the base directory. If it completes successfully, you can use `ninja run` to compile and run Knossos.
