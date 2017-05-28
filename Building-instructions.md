@@ -20,12 +20,8 @@ If you run into problems while following these directions, please [report it](ht
 
   # Download the remaining dependencies
   py tools\common\download_archive.py releng\windows\support\support.json
-  set "PATH=%PATH%;%CD%\releng\windows\support"
-
-  py configure.py
-  ninja run
   ```
-* You should now have a running instance of Knossos. To compile and run it again, you'll have to run `ninja run` again.
+* From now on you should be able to launch Knossos using the `windows_run.bat` file.
 
 # macOS
 
