@@ -3,7 +3,7 @@
 * [JSON repo schema][schema]
 
   The repo configuration can be either written by hand or generated using a tool like [Nebula][nb]. Knossos' converter augments that data with checksums and a file list. The result is documented in the second section ("generated repo files"). The client processes the generated files.
-* The [online converter's API](Converter-API)
+* The [fsnebula.org server](https://github.com/ngld/fsnebula)
 * The embedded browser's [JS API](JS-API)
 * [fso:// Links](fso-Links)
 
